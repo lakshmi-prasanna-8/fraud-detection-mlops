@@ -2,7 +2,7 @@
 
 Production-grade fraud and AML detection using XGBoost + LightGBM ensemble,
 with SHAP explainability, MLflow tracking, and real-time FastAPI scoring.
-Built to reflect production ML systems at JPMorgan Chase and Sonata Software.
+An independent portfolio project demonstrating fraud detection, explainable AI, and MLOps workflows.
 
 [![Python](https://img.shields.io/badge/python-3.11-blue)](https://python.org)
 [![XGBoost](https://img.shields.io/badge/XGBoost-2.1-orange)](https://xgboost.readthedocs.io)
@@ -52,7 +52,7 @@ Built to reflect production ML systems at JPMorgan Chase and Sonata Software.
 
 ```bash
 # 1. Install
-git clone https://github.com/YOUR_USERNAME/fraud-detection-mlops.git
+git clone https://github.com/lakshmi-prasanna-8/fraud-detection-mlops.git
 cd fraud-detection-mlops
 pip install -r requirements.txt
 
